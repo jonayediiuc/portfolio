@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonayed Ahmed</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="flex justify-between items-center px-10 py-5 bg-gray-900 border-b border-gray-800">
+
+    <!-- Logo / Name -->
+    <h1 class="text-xl font-bold text-green-400">Jonayed Ahmed</h1>
+
+    <!-- Nav Links -->
+    <div class="flex gap-8 text-gray-300 text-sm">
+      <a href="#about"   class="hover:text-green-400">About</a>
+      <a href="#skills"  class="hover:text-green-400">Skills</a>
+      <a href="#resume"  class="hover:text-green-400">Resume</a>
+      <a href="#contact" class="hover:text-green-400">Contact</a>
+    </div>
+
+    <!-- Hire Me Button -->
+    <a href="#contact" class="bg-green-400 text-gray-900 px-5 py-2 rounded-full text-sm font-semibold hover:bg-green-300">
+      Hire Me
+    </a>
+
+  </nav>
+  <!-- ===================== END NAVBAR ===================== -->
+
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="flex flex-col md:flex-row items-center justify-between px-10 py-24 max-w-5xl mx-auto gap-12">
+
+    <!-- Left: Text -->
+    <div>
+      <p class="text-green-400 text-sm mb-3">Full-Stack Developer</p>
+      <h2 class="text-5xl font-bold mb-5 leading-tight">
+        Hi, I'm <br/>
+        <span class="text-green-400">Jonayed Ahmed</span>
+      </h2>
+      <p class="text-gray-400 text-lg mb-8 max-w-md">
+        I build clean and simple web applications using JavaScript, React, Node.js and MongoDB.
+      </p>
+      <div class="flex gap-4">
+        <a href="#contact" class="bg-green-400 text-gray-900 px-6 py-3 rounded-full font-semibold hover:bg-green-300">
+          Contact Me
+        </a>
+        <a href="#resume" class="border border-gray-600 text-white px-6 py-3 rounded-full hover:border-green-400">
+          View Resume
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Photo -->
+    <div>
+      <img
+      src="my.jpg"
+      alt="Jonayed Ahmed"
+        class="w-64 h-80 object-cover object-top rounded-2xl border-4 border-green-400"
+      />
+    </div>
+
+  </section>
+  <!-- ===================== END HERO ===================== -->
+
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about" class="px-10 py-20 max-w-5xl mx-auto">
+
+    <h2 class="text-3xl font-bold mb-2">About <span class="text-green-400">Me</span></h2>
+    <div class="w-12 h-1 bg-green-400 rounded mb-8"></div>
+
+    <!-- Two columns -->
+    <div class="flex flex-col md:flex-row gap-12">
+
+      <!-- Bio text -->
+      <p class="text-gray-400 text-lg leading-relaxed md:w-1/2">
+        I am a full-stack developer from Dhaka, Bangladesh. I enjoy building websites that look good and work well. I use JavaScript on both the front end and back end to create complete web applications.
+      </p>
+
+      <!-- Info cards -->
+      <div class="grid grid-cols-2 gap-4 md:w-1/2">
+
+        <div class="bg-gray-800 rounded-xl p-4">
+          <p class="text-gray-500 text-sm">Name</p>
+          <p class="font-medium">Jonayed Ahmed</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl p-4">
+          <p class="text-gray-500 text-sm">Email</p>
+          <p class="font-medium">jonayed@gmail.com</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl p-4">
+          <p class="text-gray-500 text-sm">Location</p>
+          <p class="font-medium">Chittagong, Bangladesh</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl p-4">
+          <p class="text-gray-500 text-sm">Experience</p>
+          <p class="font-medium">3+ Years</p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  <!-- ===================== END ABOUT ===================== -->
+
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section id="skills" class="px-10 py-20 bg-gray-900">
+    <div class="max-w-5xl mx-auto">
+
+      <h2 class="text-3xl font-bold mb-2">My <span class="text-green-400">Skills</span></h2>
+      <div class="w-12 h-1 bg-green-400 rounded mb-8"></div>
+
+      <!-- 4 skill cards in a row -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- JavaScript Card -->
+        <div class="bg-gray-800 rounded-2xl p-6 text-center hover:border hover:border-green-400">
+          <img src="js.jpg" class="w-14 h-14 mx-auto object-contain rounded-xl mb-4"/>
+          <h3 class="text-lg font-semibold mb-2">JavaScript</h3>
+          <p class="text-gray-400 text-sm">ES6+, async/await, DOM manipulation.</p>
+        </div>
+
+        <!-- React Card -->
+        <div class="bg-gray-800 rounded-2xl p-6 text-center hover:border hover:border-green-400">
+          <img src="rest.jpg" class="w-14 h-14 mx-auto object-contain rounded-xl mb-4 bg-slate-900 p-1"/>          
+          <h3 class="text-lg font-semibold mb-2">React</h3>
+          <p class="text-gray-400 text-sm">Components, hooks, and state management.</p>
+        </div>
+
+        <!-- Node.js Card -->
+        <div class="bg-gray-800 rounded-2xl p-6 text-center hover:border hover:border-green-400">
+          <img src="njs.jpg" class="w-14 h-14 mx-auto object-contain rounded-xl mb-4"/>
+          <h3 class="text-lg font-semibold mb-2">Node.js</h3>
+          <p class="text-gray-400 text-sm">REST APIs, Express.js, server-side logic.</p>
+        </div>
+
+        <!-- MongoDB Card -->
+        <div class="bg-gray-800 rounded-2xl p-6 text-center hover:border hover:border-green-400">
+          <img src="mongo.jpg" class="w-14 h-14 mx-auto object-contain rounded-xl mb-4 bg-slate-900 p-1"/>
+          <h3 class="text-lg font-semibold mb-2">MongoDB</h3>
+          <p class="text-gray-400 text-sm">Database design and Mongoose ODM.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ===================== END SKILLS ===================== -->
+
+
+  <!-- ===================== RESUME SECTION ===================== -->
+  <section id="resume" class="px-10 py-20 max-w-5xl mx-auto">
+
+    <h2 class="text-3xl font-bold mb-2">My <span class="text-green-400">Resume</span></h2>
+    <div class="w-12 h-1 bg-green-400 rounded mb-8"></div>
+
+    <!-- Two columns: Education + Experience -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+      <!-- Education -->
+      <div>
+        <h3 class="text-xl font-semibold text-gray-300 mb-6">Education</h3>
+
+        <div class="flex gap-4 mb-5">
+          <div class="w-3 h-3 rounded-full bg-green-400 mt-1.5 shrink-0"></div>
+          <div class="bg-gray-800 rounded-xl p-4 w-full">
+            <p class="text-xs text-gray-500 mb-1">2024 — 2027</p>
+            <p class="font-semibold">BSc in Computer Science</p>
+            <p class="text-sm text-gray-400">International Islamic University Chittagong</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mb-5">
+          <div class="w-3 h-3 rounded-full bg-green-400 mt-1.5 shrink-0"></div>
+          <div class="bg-gray-800 rounded-xl p-4 w-full">
+            <p class="text-xs text-gray-500 mb-1">2019 — 2021</p>
+            <p class="font-semibold">Higher Secondary Certificate</p>
+            <p class="text-sm text-gray-400">Chittagong College</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mb-5">
+          <div class="w-3 h-3 rounded-full bg-green-400 mt-1.5 shrink-0"></div>
+          <div class="bg-gray-800 rounded-xl p-4 w-full">
+            <p class="text-xs text-gray-500 mb-1">2022</p>
+            <p class="font-semibold">Full-Stack Web Dev Bootcamp</p>
+            <p class="text-sm text-gray-400">Online Certification</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Experience -->
+      <div>
+        <h3 class="text-xl font-semibold text-gray-300 mb-6">Experience</h3>
+
+        <div class="flex gap-4 mb-5">
+          <div class="w-3 h-3 rounded-full bg-green-400 mt-1.5 shrink-0"></div>
+          <div class="bg-gray-800 rounded-xl p-4 w-full">
+            <p class="text-xs text-gray-500 mb-1">2024 — Present</p>
+            <p class="font-semibold">Junior Full-Stack Developer</p>
+            <p class="text-sm text-gray-400">Tech Startup, Dhaka</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mb-5">
+          <div class="w-3 h-3 rounded-full bg-green-400 mt-1.5 shrink-0"></div>
+          <div class="bg-gray-800 rounded-xl p-4 w-full">
+            <p class="text-xs text-gray-500 mb-1">2023</p>
+            <p class="font-semibold">Frontend Developer Intern</p>
+            <p class="text-sm text-gray-400">Creative Agency, Dhaka</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mb-5">
+          <div class="w-3 h-3 rounded-full bg-green-400 mt-1.5 shrink-0"></div>
+          <div class="bg-gray-800 rounded-xl p-4 w-full">
+            <p class="text-xs text-gray-500 mb-1">2022</p>
+            <p class="font-semibold">Freelance Web Developer</p>
+            <p class="text-sm text-gray-400">Remote — Various Clients</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Download CV button -->
+    <div class="text-center mt-10">
+      <a href="#" class="bg-green-400 text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-green-300">
+        Download CV
+      </a>
+    </div>
+
+  </section>
+  <!-- ===================== END RESUME ===================== -->
+
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact" class="px-10 py-20 bg-gray-900">
+    <div class="max-w-5xl mx-auto">
+
+      <h2 class="text-3xl font-bold mb-2">Contact <span class="text-green-400">Me</span></h2>
+      <div class="w-12 h-1 bg-green-400 rounded mb-8"></div>
+
+      <!-- Two columns -->
+      <div class="flex flex-col md:flex-row gap-12">
+
+        <!-- Contact Info -->
+        <div class="flex flex-col gap-4 md:w-1/2">
+
+          <div class="bg-gray-800 rounded-xl p-5">
+            <p class="text-sm text-gray-500 mb-1">Email</p>
+            <p class="font-medium">jonayed@gmail.com</p>
+          </div>
+
+          <div class="bg-gray-800 rounded-xl p-5">
+            <p class="text-sm text-gray-500 mb-1">Location</p>
+            <p class="font-medium">Chittagong, Bangladesh</p>
+          </div>
+
+          <div class="bg-gray-800 rounded-xl p-5">
+            <p class="text-sm text-gray-500 mb-1">Availability</p>
+            <p class="font-medium text-green-400">Open to opportunities</p>
+          </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <form class="flex flex-col gap-4 md:w-1/2">
+
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="bg-gray-800 border border-gray-700 text-white placeholder-gray-500 rounded-xl px-4 py-3 outline-none focus:border-green-400"
+          />
+
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="bg-gray-800 border border-gray-700 text-white placeholder-gray-500 rounded-xl px-4 py-3 outline-none focus:border-green-400"
+          />
+
+          <textarea
+            rows="5"
+            placeholder="Your Message"
+            class="bg-gray-800 border border-gray-700 text-white placeholder-gray-500 rounded-xl px-4 py-3 outline-none focus:border-green-400 resize-none"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="bg-green-400 text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-green-300 w-fit"
+          >
+            Send Message
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- ===================== END CONTACT ===================== -->
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-gray-950 border-t border-gray-800 py-6 text-center text-sm text-gray-500">
+    <p>© 2026 Jonayed Ahmed. All rights reserved.</p>
+  </footer>
+  <!-- ===================== END FOOTER ===================== -->
+
+</body>
+</html>
